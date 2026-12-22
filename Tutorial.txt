@@ -1,0 +1,17 @@
+venv activation command : 
+.\venv\Scripts\Activate.ps1
+
+libraries used : python -m pip install pandas numpy scikit-learn streamlit joblib ucimlrepo matplotlib
+
+Library	Purpose
+Pandas	Dataset handling
+NumPy	Numerical operations
+Scikit-learn	ML model training
+Streamlit	Web application
+Joblib	Save and load trained model
+UCImlrepo	Download dataset
+Matplotlib	Visualizations
+
+To run use this command: 
+streamlit run app.py
+
